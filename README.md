@@ -1,32 +1,21 @@
-# React + TypeScript + Vite
+# Offline Notes Lab
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Live Deployment:** [https://Davoski1.github.io/offline-notes-lab/](https://Davoski1.github.io/offline-notes-lab/)
 
-Currently, two official plugins are available:
+**Node.js Version Used:** 20.x
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Run locally
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Verify the build
+```bash
+npm run check
+npm run build
+npm run preview
+```
+
+## PWA test
+Open the deployed site (or local preview), install the app or inspect the manifest, switch Network to Offline in Developer Tools, reload the page, and create a note to verify it still functions without a network connection.
